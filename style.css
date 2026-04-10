@@ -1,0 +1,17 @@
+.folder { 
+    color: blue; 
+    cursor: pointer; 
+    font-weight: bold; 
+}
+
+ .file { 
+    color: green;
+     cursor: pointer; 
+    }
+
+#content { 
+    border: 1px solid #ccc; 
+    padding: 10px; 
+    margin-top: 10px; 
+    white-space: pre-wrap;
+ }

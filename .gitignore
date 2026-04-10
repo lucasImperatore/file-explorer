@@ -1,0 +1,15 @@
+# Dependências
+node_modules/
+
+# Arquivos de log do npm
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Sistema operacional (opcional, mas bom ter)
+.DS_Store
+Thumbs.db
+
+# Pastas de distribuição (quando você gerar o .exe do app)
+dist/
+out/
